@@ -1,0 +1,1 @@
+Place the friends' MP4 videos in this folder, then add their paths in memories.js.
